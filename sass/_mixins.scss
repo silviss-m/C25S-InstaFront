@@ -1,0 +1,13 @@
+@mixin bordes-header {
+  border: 0.3px solid $primary-color;
+  border-radius: 5px;
+}
+
+@mixin bordes-main {
+  border: 0.4px solid rgba(#222222, 0.25);
+  border-radius: 5px;
+}
+
+@mixin borde-redondo {
+  border-radius: 50%;
+}
